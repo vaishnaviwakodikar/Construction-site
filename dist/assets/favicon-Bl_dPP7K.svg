@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Orange rounded square background -->
+  <rect width="32" height="32" rx="6" fill="#F4640A"/>
+
+  <!-- Main building body -->
+  <polygon points="4,28 4,11 12,7.5 20,11 20,28" fill="white"/>
+
+  <!-- Windows on main building -->
+  <rect x="6"    y="13" width="3.5" height="3.5" fill="#F4640A"/>
+  <rect x="10.5" y="13" width="3.5" height="3.5" fill="#F4640A"/>
+  <rect x="6"    y="18" width="3.5" height="3.5" fill="#F4640A"/>
+  <rect x="10.5" y="18" width="3.5" height="3.5" fill="#F4640A"/>
+
+  <!-- Door -->
+  <rect x="9" y="23" width="6" height="5" fill="#F4640A"/>
+
+  <!-- Secondary building (right) -->
+  <polygon points="20,28 20,15 28,12.5 28,28" fill="white" opacity="0.85"/>
+
+  <!-- Windows on secondary building -->
+  <rect x="21.5" y="17" width="3" height="3" fill="#F4640A"/>
+  <rect x="21.5" y="22" width="3" height="3" fill="#F4640A"/>
+</svg>
