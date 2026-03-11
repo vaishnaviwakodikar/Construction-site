@@ -1,0 +1,266 @@
+/* =====================
+   Navbar Header
+   ===================== */
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #1a1a2e; /* site-dark */
+  border-bottom: 1px solid #3a3a4a; /* site-steel */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+}
+
+/* Dark mode override */
+.dark .navbar-header {
+  background-color: #2a2a3a; /* site-charcoal */
+}
+
+/* =====================
+   Container
+   ===================== */
+.navbar-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .navbar-container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navbar-container {
+    padding: 0 2rem;
+  }
+}
+
+/* =====================
+   Inner Row
+   ===================== */
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3.5rem; /* h-14 */
+}
+
+@media (min-width: 640px) {
+  .navbar-inner {
+    height: 4rem; /* h-16 */
+  }
+}
+
+/* =====================
+   Logo
+   ===================== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.navbar-logo-icon {
+  width: 2rem;
+  height: 2rem;
+  background-color: #f97316; /* site-orange */
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.navbar-logo-svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: white;
+}
+
+.navbar-logo-text {
+  font-family: 'Oswald', 'Impact', sans-serif; /* font-display */
+  font-size: 1.25rem;
+  color: white;
+  letter-spacing: 0.2em;
+  font-weight: 600;
+}
+
+@media (min-width: 640px) {
+  .navbar-logo-text {
+    font-size: 1.5rem;
+  }
+}
+
+.navbar-logo-accent {
+  color: #f97316; /* site-orange */
+}
+
+/* =====================
+   Desktop Nav Links
+   ===================== */
+.navbar-links {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .navbar-links {
+    display: flex;
+  }
+}
+
+.navbar-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #9ca3af; /* gray-400 */
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.navbar-link:hover {
+  color: white;
+}
+
+.navbar-link--active {
+  color: #bac58c; /* site-orange */
+}
+
+/* =====================
+   Right Side
+   ===================== */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .navbar-right {
+    gap: 0.75rem;
+  }
+}
+
+/* =====================
+   Dark Mode Toggle Button
+   ===================== */
+.navbar-icon-btn {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.navbar-icon-btn:hover {
+  color: white;
+  background-color: #3a3a4a; /* site-steel */
+}
+
+.navbar-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+
+/* =====================
+   User Section
+   ===================== */
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar-avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  background-color: #615038; /* site-orange */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.navbar-user-info {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .navbar-user-info {
+    display: block;
+  }
+}
+
+.navbar-user-name {
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+  margin: 0;
+}
+
+.navbar-user-role {
+  color: #6b7280; /* gray-500 */
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.navbar-signout {
+  margin-left: 0.25rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.navbar-signout:hover {
+  color: #f97316; /* site-orange */
+  background-color: #3a3a4a; /* site-steel */
+}
+
+/* =====================
+   Mobile Nav
+   ===================== */
+.navbar-mobile {
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .navbar-mobile {
+    display: none;
+  }
+}
+
+.navbar-mobile-link {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding-bottom: 0.25rem;
+  text-decoration: none;
+  color: #9ca3af;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.navbar-mobile-link--active {
+  color: #f97316;
+  border-bottom-color: #f97316;
+}
