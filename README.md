@@ -6,7 +6,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Technology | Version | Purpose |
 |---|---|---|
@@ -19,7 +19,7 @@
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js 18+ 
@@ -50,7 +50,7 @@ npm run preview
 
 ---
 
-## 🔑 Demo Credentials
+##  Demo Credentials
 
 | Field | Value |
 |---|---|
@@ -89,13 +89,13 @@ npm run preview
 - Full validation with field-level error messages
 - Success toast on submission → redirects to Project List
 
-### Dark Mode 🌙
+### Dark Mode 
 - Toggle in the navbar (sun/moon icon)
 - Persisted to `localStorage`
 
 ---
 
-## 🏗 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -119,31 +119,31 @@ src/
 
 ---
 
-## ✅ Features Implemented
+##  Features Implemented
 
-- [x] Login screen with mock auth (test@test.com / 123456)
-- [x] Error handling on failed login with shake animation
-- [x] Protected routes (redirect to login if not authenticated)
-- [x] Project list with 5 hard-coded projects
-- [x] Status badges with color coding
-- [x] Search by name/location
-- [x] **Bonus:** Filter by status
-- [x] DPR form with all required fields
-- [x] Date picker (capped at today)
-- [x] Weather selection as visual emoji grid
-- [x] Worker count with ± increment buttons
-- [x] Textarea with 1000-char counter
-- [x] Photo upload with live thumbnail previews (up to 3)
-- [x] Full client-side validation with descriptive errors
-- [x] Success toast on DPR submission
-- [x] Back navigation from DPR to Project List
-- [x] **Bonus:** Dark mode toggle (persisted to localStorage)
-- [x] **Bonus:** Animated transitions (slide-up, fade-in, shake)
-- [x] Responsive design (375px mobile → 768px tablet → 1280px desktop)
-- [x] No horizontal scroll on any screen size
-- [x] Session persistence (stays logged in on page refresh)
+-  Login screen with mock auth (test@test.com / 123456)
+-  Error handling on failed login with shake animation
+-  Protected routes (redirect to login if not authenticated)
+-  Project list with 5 hard-coded projects
+-  Status badges with color coding
+-  Search by name/location
+-  **Bonus:** Filter by status
+-  DPR form with all required fields
+-  Date picker (capped at today)
+-  Weather selection as visual emoji grid
+-  Worker count with ± increment buttons
+-  Textarea with 1000-char counter
+-  Photo upload with live thumbnail previews (up to 3)
+-  Full client-side validation with descriptive errors
+-  Success toast on DPR submission
+-  Back navigation from DPR to Project List
+-  **Bonus:** Dark mode toggle (persisted to localStorage)
+-  **Bonus:** Animated transitions (slide-up, fade-in, shake)
+-  Responsive design (375px mobile → 768px tablet → 1280px desktop)
+-  No horizontal scroll on any screen size
+-  Session persistence (stays logged in on page refresh)
 
-## ❌ Not Implemented / Known Limitations
+##  Not Implemented / Known Limitations
 
 - No real backend / API (all data is mock / in-memory)
 - DPR submissions are not persisted — resetting on page reload
@@ -154,7 +154,7 @@ src/
 
 ---
 
-## 🎨 Design Decisions
+##  Design Decisions
 
 - **Aesthetic**: Industrial / utilitarian dark theme with orange accents — feels native to construction context
 - **Typography**: Bebas Neue (display headings) + DM Sans (body) — bold and legible
@@ -163,6 +163,4 @@ src/
 
 ---
 
-## 📄 License
 
-MIT
